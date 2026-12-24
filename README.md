@@ -27,12 +27,6 @@ At **Logicwind** (Back End Developer intern, Sep 2025 to May 2026), I modernised
 
 <br />
 
-### 🛠️ What I work with
-
-TypeScript · Node.js · PostgreSQL · Redis · GraphQL · Next.js · React · Docker
-
-<br />
-
 ### 👋 Say hello
 
 I'm open to remote full-time roles in AI backend, AI SDE and forward deployed engineering, as well as short contracts. I can offer 4–6 hours of US/EU overlap.
